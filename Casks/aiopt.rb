@@ -11,8 +11,8 @@
 # download; otherwise Gatekeeper refuses the app as "damaged". Official homebrew/cask rejects a
 # cask that bypasses Gatekeeper. Once the builds are signed and notarized, drop the postflight.
 cask "aiopt" do
-  version "1.0.45"
-  sha256 "d4408c92ae7acd2e68f6fd4b8df0fa823958cefbf0d87e26245d7e39703898e0"
+  version "1.0.46"
+  sha256 "6770dda33cef16e16ac594a7a5b8eaad5c7a3d17f1cfac538b25271c5047ae77"
 
   url "https://github.com/rushteam/aiopt/releases/download/v#{version}/AiOpt-#{version}-arm64.dmg"
   name "AiOpt"
